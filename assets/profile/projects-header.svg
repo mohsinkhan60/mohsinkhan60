@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="152" viewBox="0 0 800 152" font-family="Arial,sans-serif">
+  <title>Mohsin Khan — AI/ML Engineer &amp; Data Scientist</title>
+  <defs>
+    <linearGradient id="bg" x2="95%" y2="30%">
+      <stop stop-color="#00795f"/><stop offset=".6" stop-color="#0a372e"/><stop offset="1" stop-color="#101919"/>
+    </linearGradient>
+    <clipPath id="crop"><rect width="800" height="152" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#crop)">
+    <rect width="800" height="152" fill="url(#bg)"/>
+    <g fill="none" stroke="#69f0cc" transform="rotate(-24 706 76)">
+      <ellipse cx="706" cy="76" rx="195" ry="54" opacity=".35" stroke-dasharray="6 8"/>
+      <ellipse cx="706" cy="76" rx="148" ry="43" opacity=".65"/>
+      <ellipse cx="706" cy="76" rx="100" ry="32" opacity=".3"/>
+      <circle cx="706" cy="33" r="7" fill="#76f8d0"/>
+    </g>
+    <text x="34" y="68" fill="white" font-size="44" font-weight="bold">Mohsin <tspan fill="#78f6d0">Khan</tspan></text>
+    <text x="36" y="112" fill="white" font-size="27">AI/ML Engineer &amp; Data Scientist</text>
+  </g>
+</svg>

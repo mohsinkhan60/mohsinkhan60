@@ -1,60 +1,60 @@
-<h1>Hi 👋, I'm Mohsin Khan</h1>
+<a href="https://mohsinkhandev.vercel.app/">
+  <img src="assets/banner.png" width="100%" alt="Mohsin Khan — AI/ML Engineer &amp; Data Scientist. Turning AI models into real-world products." />
+</a>
 
-
-Passionate about **designing**, **building**, and **scaling** efficient web applications. With deep expertise in both **front-end** and **back-end technologies**, **cloud platforms**, and **DevOps practices**, I continuously explore innovative solutions to enhance performance and user experience. Always eager to embrace new **tools** and **methodologies** to stay at the forefront of web development.
-
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/7ed7d5ca074b48b328150e5a231e8d1f.gif" />
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohsinkhan60&label=Visitors%20Count&color=0e75b6&style=flat" alt="mohsinkhan" /> </p>
-
-
-
----
-<h3 align="left">Connect with me:</h3>
-<p><a  href="https://github.com/mohsinkhan60"  target="_blank"><img  alt="Github"  src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a>  <a  href="https://www.linkedin.com/in/mohsinkhandev"  target="_blank"><img  alt="LinkedIn"  src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> 
-<a href="mailto:mohsinkhan.contact0@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<p align="center">
+  <b>Full Stack Developer at Outstep Technologies</b><br />
+  Islamabad, Pakistan
 </p>
 
-<h3 align="left">:hammer_and_wrench: Things I code with:</h3>
-<p align="left"> 
-<img  alt="React"  src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-
-<img  alt="Nextjs"  src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-
-<img  alt="Tailwind"  src="https://img.shields.io/badge/tailwindcss-253d66?&logo=tailwindcss" />
-
-<img  alt="Docker"  src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-
-<img  alt="TypeScript"  src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-
-<img  alt="redux"  src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-
-<img  alt="git"  src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-
-<img  alt="npm"  src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-
-<img  alt="html5"  src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-
-<img  alt="Brave browser"  src="https://img.shields.io/badge/-Brave_Browser-FB542B?style=flat-square&logo=brave&logoColor=white" />
-
-<img  alt="Prettier"  src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" />
-
-<img  alt="Nodejs"  src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-
-<img  alt="Expressjs"  src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff&style=flat" />
-
-<img  alt="GraphQL"  src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
-
-<img  alt="Apollo"  src="https://img.shields.io/badge/-Apollo%20GraphQL-311C87?style=flat-square&logo=apollo-graphql&logoColor=white" />
-
-<img  alt="Redis"  src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-
-<img  alt="Mongodb"  src="https://img.shields.io/badge/-MongoDB-4DB33D?style=flat&logo=mongodb&logoColor=FFFFFF" />
-
-<img  alt="Postgres"  src="https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" />
-
-<img  alt="Postman"  src="https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
+<p align="center">
+  <a href="https://mohsinkhandev.vercel.app/"><picture><source media="(max-width: 360px)" srcset="assets/ui/portfolio.svg" width="84" height="25" /><img src="assets/ui/portfolio.svg" width="96" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/mohsinkhandev"><picture><source media="(max-width: 360px)" srcset="assets/ui/linkedin.svg" width="84" height="25" /><img src="assets/ui/linkedin.svg" width="96" alt="LinkedIn" /></picture></a>
+  <a href="mailto:mohsinkhan.contact0@gmail.com"><picture><source media="(max-width: 360px)" srcset="assets/ui/email.svg" width="84" height="25" /><img src="assets/ui/email.svg" width="96" alt="Email me" /></picture></a>
 </p>
 
-<br/>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohsinkhan60&show_icons=true&locale=en&layout=compact" alt="mohsinkhan60" /></p>
+I’m **Mohsin Khan**, an **AI/ML Engineer & Data Scientist**. I train models in Python, serve predictions through FastAPI and Flask, and build interfaces with React and Next.js. [More about my work](https://mohsinkhandev.vercel.app/about#experience)
+
+## Featured
+
+<p align="center">
+  <a href="https://cal.com/mohsin-khan/30min"><img src="assets/profile/call.svg" alt="Book a Free 30-Minute Call — Cal.com" /></a>
+  <a href="https://mohsinkhandev.vercel.app/"><img src="assets/profile/website.svg" alt="Visit My Website — mohsinkhandev.vercel.app" /></a>
+</p>
+
+## Projects
+
+<!-- projects:start -->
+<p align="center">
+  <a href="https://cat-vs-dog-prediction.vercel.app/"><img src="assets/profile/petvision-result380.svg" alt="PetVision AI — Upload a cat or dog photo to see the model’s prediction and confidence score. — TensorFlow Lite · Flask · React — Live demo" /></a>
+  <a href="https://ml-flight-price-prediction-frontend.vercel.app/"><img src="assets/profile/flightfare-result380.svg" alt="FlightFare AI — Estimate a flight’s price by route, airline and date using random forest regression. — scikit-learn · Flask · React — Live demo" /></a>
+</p>
+
+### Web Applications
+
+<p align="center">
+  <a href="https://full-stack-e-commerce-sable.vercel.app/"><img src="assets/profile/marketpro380.svg" alt="MarketPro — A grocery store with checkout and a dashboard for managing products and orders. — Live demo" /></a>
+  <a href="https://bloging-website-lac.vercel.app/"><img src="assets/profile/blog380.svg" alt="Blogging platform — A publishing app with a post editor, topic search and category filters. — Live demo" /></a>
+  <br /><a href="https://kree8-phi.vercel.app/"><img src="assets/profile/kree8380.svg" alt="Kree8 — An agency site where visitors can explore work, compare plans and book a call. — Live demo" /></a>
+  <a href="PROJECTS.md#holatrato"><img src="assets/profile/holatrato-dashboard380.svg" alt="HolaTrato — A real estate dashboard for managing property listings, WhatsApp conversations and leads. — View project details" /></a>
+</p>
+
+**Source code** · [PetVision AI](https://github.com/mohsinkhan60/cat-vs-dog) · [FlightFare AI](https://github.com/mohsinkhan60/ml_flight_price_prediction) · [MarketPro](https://github.com/mohsinkhan60/full-stack-e-commerce) · [Blogging platform](https://github.com/mohsinkhan60/bloging-website)
+<!-- projects:end -->
+
+<p align="center">
+  <a href="PROJECTS.md"><b>View all projects</b></a> &nbsp;·&nbsp;
+  <a href="https://mohsinkhandev.vercel.app/projects"><b>Explore my portfolio ↗</b></a>
+</p>
+
+## Tech Stack
+
+<!-- Brand marks from SVG Logos and Devicon via Iconify. Rebuild with node scripts/build-stack.mjs. -->
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/stack-mobile.svg" />
+  <img src="assets/stack.svg" width="100%" alt="Machine Learning — Python, TensorFlow, PyTorch, scikit-learn. Data Analysis — pandas, NumPy, Jupyter. APIs and Deployment — FastAPI, Flask, Docker, Vercel. Web Development — React, Next.js, TypeScript, Tailwind CSS. Databases — PostgreSQL, MongoDB, Firebase." />
+</picture>
+
+## Let’s Work Together
+
+I’m open to AI/ML and full-stack roles, research collaborations, and freelance projects. If you’re working on a model or building an app around one, [email me](mailto:mohsinkhan.contact0@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mohsinkhandev).
