@@ -18,25 +18,21 @@ I’m **Mohsin Khan**, an **AI/ML Engineer & Data Scientist**. I train models in
 ## Featured
 
 <p align="center">
-  <a href="https://cal.com/mohsin-khan/30min"><img src="assets/profile/call.svg" alt="Book a Free 30-Minute Call — Cal.com" /></a>
-  <a href="https://mohsinkhandev.vercel.app/"><img src="assets/profile/website.svg" alt="Visit My Website — mohsinkhandev.vercel.app" /></a>
+  <a href="https://cal.com/mohsin-khan/30min"><picture><source media="(max-width: 700px)" srcset="assets/profile/call.svg" width="100%" /><img src="assets/profile/call.svg" width="49.5%" alt="Book a Free 30-Minute Call — Cal.com" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="https://mohsinkhandev.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/profile/website.svg" width="100%" /><img src="assets/profile/website.svg" width="49.5%" alt="Visit My Website — mohsinkhandev.vercel.app" /></picture></a>
 </p>
 
 ## Projects
 
 <!-- projects:start -->
 <p align="center">
-  <a href="https://cat-vs-dog-prediction.vercel.app/"><img src="assets/profile/petvision-result380.svg" alt="PetVision AI — Upload a cat or dog photo to see the model’s prediction and confidence score. — TensorFlow Lite · Flask · React — Live demo" /></a>
-  <a href="https://ml-flight-price-prediction-frontend.vercel.app/"><img src="assets/profile/flightfare-result380.svg" alt="FlightFare AI — Estimate a flight’s price by route, airline and date using random forest regression. — scikit-learn · Flask · React — Live demo" /></a>
+  <a href="https://cat-vs-dog-prediction.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/profile/petvision-result380.svg" width="100%" /><img src="assets/profile/petvision-result380.svg" width="49.5%" alt="PetVision AI — Upload a cat or dog photo to see the model’s prediction and confidence score. — TensorFlow Lite · Flask · React — Live demo" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="https://ml-flight-price-prediction-frontend.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/profile/flightfare-result380.svg" width="100%" /><img src="assets/profile/flightfare-result380.svg" width="49.5%" alt="FlightFare AI — Estimate a flight’s price by route, airline and date using random forest regression. — scikit-learn · Flask · React — Live demo" /></picture></a>
 </p>
 
 ### Web Applications
 
 <p align="center">
-  <a href="https://full-stack-e-commerce-sable.vercel.app/"><img src="assets/profile/marketpro380.svg" alt="MarketPro — A grocery store with checkout and a dashboard for managing products and orders. — Live demo" /></a>
-  <a href="https://bloging-website-lac.vercel.app/"><img src="assets/profile/blog380.svg" alt="Blogging platform — A publishing app with a post editor, topic search and category filters. — Live demo" /></a>
-  <br /><a href="https://kree8-phi.vercel.app/"><img src="assets/profile/kree8380.svg" alt="Kree8 — An agency site where visitors can explore work, compare plans and book a call. — Live demo" /></a>
-  <a href="PROJECTS.md#holatrato"><img src="assets/profile/holatrato-dashboard380.svg" alt="HolaTrato — A real estate dashboard for managing property listings, WhatsApp conversations and leads. — View project details" /></a>
+  <a href="https://full-stack-e-commerce-sable.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/profile/marketpro380.svg" width="100%" /><img src="assets/profile/marketpro380.svg" width="49.5%" alt="MarketPro — A grocery store with checkout and a dashboard for managing products and orders. — Live demo" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="https://bloging-website-lac.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/profile/blog380.svg" width="100%" /><img src="assets/profile/blog380.svg" width="49.5%" alt="Blogging platform — A publishing app with a post editor, topic search and category filters. — Live demo" /></picture></a>
+  <br /><a href="https://kree8-phi.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/profile/kree8380.svg" width="100%" /><img src="assets/profile/kree8380.svg" width="49.5%" alt="Kree8 — An agency site where visitors can explore work, compare plans and book a call. — Live demo" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="PROJECTS.md#holatrato"><picture><source media="(max-width: 700px)" srcset="assets/profile/holatrato-dashboard380.svg" width="100%" /><img src="assets/profile/holatrato-dashboard380.svg" width="49.5%" alt="HolaTrato — A real estate dashboard for managing property listings, WhatsApp conversations and leads. — View project details" /></picture></a>
 </p>
 
 **Source code** · [PetVision AI](https://github.com/mohsinkhan60/cat-vs-dog) · [FlightFare AI](https://github.com/mohsinkhan60/ml_flight_price_prediction) · [MarketPro](https://github.com/mohsinkhan60/full-stack-e-commerce) · [Blogging platform](https://github.com/mohsinkhan60/bloging-website)

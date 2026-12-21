@@ -13,8 +13,7 @@ Upload a cat or dog photo to see the model’s prediction and confidence score.
 <code>TensorFlow Lite</code> <code>Flask</code> <code>React</code>
 
 <p align="center">
-  <a href="assets/featured/petvision.webp"><img src="assets/profile/gallery-petvision.svg" alt="PetVision AI — Classifier home page" /></a>
-  <a href="assets/featured/petvision-result.webp"><img src="assets/profile/gallery-petvision-result.svg" alt="PetVision AI — Kitten photo with a cat prediction and confidence score" /></a>
+  <a href="assets/featured/petvision.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-petvision.svg" width="100%" /><img src="assets/profile/gallery-petvision.svg" width="49.5%" alt="PetVision AI — Classifier home page" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/petvision-result.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-petvision-result.svg" width="100%" /><img src="assets/profile/gallery-petvision-result.svg" width="49.5%" alt="PetVision AI — Kitten photo with a cat prediction and confidence score" /></picture></a>
 </p>
 
 <p align="center">
@@ -31,8 +30,7 @@ Estimate a flight’s price by route, airline and date using random forest regre
 <code>scikit-learn</code> <code>Flask</code> <code>React</code>
 
 <p align="center">
-  <a href="assets/featured/flightfare.png"><img src="assets/profile/gallery-flightfare.svg" alt="FlightFare AI — Departure city selection" /></a>
-  <a href="assets/featured/flightfare-result.png"><img src="assets/profile/gallery-flightfare-result.svg" alt="FlightFare AI — Estimated fare for a Mumbai to Hyderabad flight" /></a>
+  <a href="assets/featured/flightfare.png"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-flightfare.svg" width="100%" /><img src="assets/profile/gallery-flightfare.svg" width="49.5%" alt="FlightFare AI — Departure city selection" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/flightfare-result.png"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-flightfare-result.svg" width="100%" /><img src="assets/profile/gallery-flightfare-result.svg" width="49.5%" alt="FlightFare AI — Estimated fare for a Mumbai to Hyderabad flight" /></picture></a>
 </p>
 
 <p align="center">
@@ -51,8 +49,7 @@ A grocery store with checkout and a dashboard for managing products and orders.
 <code>React</code> <code>Redux Toolkit</code> <code>Firebase</code>
 
 <p align="center">
-  <a href="assets/featured/marketpro.webp"><img src="assets/profile/gallery-marketpro.svg" alt="MarketPro — Grocery storefront and categories" /></a>
-  <a href="assets/featured/marketpro-dashboard.webp"><img src="assets/profile/gallery-marketpro-dashboard.svg" alt="MarketPro — Sales and order dashboard" /></a>
+  <a href="assets/featured/marketpro.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-marketpro.svg" width="100%" /><img src="assets/profile/gallery-marketpro.svg" width="49.5%" alt="MarketPro — Grocery storefront and categories" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/marketpro-dashboard.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-marketpro-dashboard.svg" width="100%" /><img src="assets/profile/gallery-marketpro-dashboard.svg" width="49.5%" alt="MarketPro — Sales and order dashboard" /></picture></a>
 </p>
 
 <p align="center">
@@ -69,8 +66,7 @@ A publishing app with a post editor, topic search and category filters.
 <code>React</code> <code>Tailwind CSS</code> <code>Firebase</code>
 
 <p align="center">
-  <a href="assets/featured/blog.webp"><img src="assets/profile/gallery-blog.svg" alt="Blogging platform — Article grid and category filters" /></a>
-  <a href="assets/featured/blog-editor.webp"><img src="assets/profile/gallery-blog-editor.svg" alt="Blogging platform — Post editor with a cover image upload" /></a>
+  <a href="assets/featured/blog.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-blog.svg" width="100%" /><img src="assets/profile/gallery-blog.svg" width="49.5%" alt="Blogging platform — Article grid and category filters" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/blog-editor.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-blog-editor.svg" width="100%" /><img src="assets/profile/gallery-blog-editor.svg" width="49.5%" alt="Blogging platform — Post editor with a cover image upload" /></picture></a>
 </p>
 
 <p align="center">
@@ -87,8 +83,7 @@ An agency site where visitors can explore work, compare plans and book a call.
 <code>Next.js</code> <code>TypeScript</code> <code>Framer Motion</code>
 
 <p align="center">
-  <a href="assets/featured/kree8.webp"><img src="assets/profile/gallery-kree8.svg" alt="Kree8 — Agency home page" /></a>
-  <a href="assets/featured/kree8-pricing.webp"><img src="assets/profile/gallery-kree8-pricing.svg" alt="Kree8 — Service options and pricing plans" /></a>
+  <a href="assets/featured/kree8.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-kree8.svg" width="100%" /><img src="assets/profile/gallery-kree8.svg" width="49.5%" alt="Kree8 — Agency home page" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/kree8-pricing.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-kree8-pricing.svg" width="100%" /><img src="assets/profile/gallery-kree8-pricing.svg" width="49.5%" alt="Kree8 — Service options and pricing plans" /></picture></a>
 </p>
 
 <p align="center">
@@ -104,8 +99,7 @@ A real estate dashboard for managing property listings, WhatsApp conversations a
 <code>React</code> <code>FastAPI</code> <code>Supabase</code>
 
 <p align="center">
-  <a href="assets/featured/holatrato.webp"><img src="assets/profile/gallery-holatrato.svg" alt="HolaTrato — WhatsApp assistant for property sales" /></a>
-  <a href="assets/featured/holatrato-dashboard.webp"><img src="assets/profile/gallery-holatrato-dashboard.svg" alt="HolaTrato — Property listings and recent conversations" /></a>
+  <a href="assets/featured/holatrato.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-holatrato.svg" width="100%" /><img src="assets/profile/gallery-holatrato.svg" width="49.5%" alt="HolaTrato — WhatsApp assistant for property sales" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/holatrato-dashboard.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-holatrato-dashboard.svg" width="100%" /><img src="assets/profile/gallery-holatrato-dashboard.svg" width="49.5%" alt="HolaTrato — Property listings and recent conversations" /></picture></a>
 </p>
 
 <p align="center">
@@ -123,7 +117,7 @@ Founders can explore software development services, compare pricing and contact 
 <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code>
 
 <p align="center">
-  <a href="assets/featured/outstep.webp"><img src="assets/profile/gallery-outstep.svg" alt="Outstep — Software development services and project inquiry form entry point" width="100%" /></a>
+  <a href="assets/featured/outstep.webp"><img src="assets/profile/gallery-outstep.svg" width="100%" alt="Outstep — Software development services and project inquiry form entry point" /></a>
 </p>
 
 <p align="center">
@@ -139,7 +133,7 @@ A responsive banking landing page that introduces card benefits, payment options
 <code>React</code> <code>Tailwind CSS</code> <code>Vite</code>
 
 <p align="center">
-  <a href="assets/featured/hoo-bank.webp"><img src="assets/profile/gallery-hoo-bank.svg" alt="Hoo Bank — Digital payment cards and bank statistics" width="100%" /></a>
+  <a href="assets/featured/hoo-bank.webp"><img src="assets/profile/gallery-hoo-bank.svg" width="100%" alt="Hoo Bank — Digital payment cards and bank statistics" /></a>
 </p>
 
 <p align="center">
