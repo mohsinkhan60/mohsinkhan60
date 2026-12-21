@@ -13,7 +13,7 @@ Upload a cat or dog photo to see the model’s prediction and confidence score.
 <code>TensorFlow Lite</code> <code>Flask</code> <code>React</code>
 
 <p align="center">
-  <a href="assets/featured/petvision.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-petvision.svg" width="100%" /><img src="assets/profile/gallery-petvision.svg" width="49.5%" alt="PetVision AI — Classifier home page" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/petvision-result.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-petvision-result.svg" width="100%" /><img src="assets/profile/gallery-petvision-result.svg" width="49.5%" alt="PetVision AI — Kitten photo with a cat prediction and confidence score" /></picture></a>
+  <a href="assets/featured/petvision.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-petvision.svg" width="100%" /><img src="assets/profile/gallery-petvision.svg" width="50%" alt="PetVision AI — Classifier home page" /></picture></a><a href="assets/featured/petvision-result.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-petvision-result.svg" width="100%" /><img src="assets/profile/gallery-petvision-result.svg" width="50%" alt="PetVision AI — Kitten photo with a cat prediction and confidence score" /></picture></a>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Estimate a flight’s price by route, airline and date using random forest regre
 <code>scikit-learn</code> <code>Flask</code> <code>React</code>
 
 <p align="center">
-  <a href="assets/featured/flightfare.png"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-flightfare.svg" width="100%" /><img src="assets/profile/gallery-flightfare.svg" width="49.5%" alt="FlightFare AI — Departure city selection" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/flightfare-result.png"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-flightfare-result.svg" width="100%" /><img src="assets/profile/gallery-flightfare-result.svg" width="49.5%" alt="FlightFare AI — Estimated fare for a Mumbai to Hyderabad flight" /></picture></a>
+  <a href="assets/featured/flightfare.png"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-flightfare.svg" width="100%" /><img src="assets/profile/gallery-flightfare.svg" width="50%" alt="FlightFare AI — Departure city selection" /></picture></a><a href="assets/featured/flightfare-result.png"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-flightfare-result.svg" width="100%" /><img src="assets/profile/gallery-flightfare-result.svg" width="50%" alt="FlightFare AI — Estimated fare for a Mumbai to Hyderabad flight" /></picture></a>
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@ A grocery store with checkout and a dashboard for managing products and orders.
 <code>React</code> <code>Redux Toolkit</code> <code>Firebase</code>
 
 <p align="center">
-  <a href="assets/featured/marketpro.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-marketpro.svg" width="100%" /><img src="assets/profile/gallery-marketpro.svg" width="49.5%" alt="MarketPro — Grocery storefront and categories" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/marketpro-dashboard.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-marketpro-dashboard.svg" width="100%" /><img src="assets/profile/gallery-marketpro-dashboard.svg" width="49.5%" alt="MarketPro — Sales and order dashboard" /></picture></a>
+  <a href="assets/featured/marketpro.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-marketpro.svg" width="100%" /><img src="assets/profile/gallery-marketpro.svg" width="50%" alt="MarketPro — Grocery storefront and categories" /></picture></a><a href="assets/featured/marketpro-dashboard.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-marketpro-dashboard.svg" width="100%" /><img src="assets/profile/gallery-marketpro-dashboard.svg" width="50%" alt="MarketPro — Sales and order dashboard" /></picture></a>
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ A publishing app with a post editor, topic search and category filters.
 <code>React</code> <code>Tailwind CSS</code> <code>Firebase</code>
 
 <p align="center">
-  <a href="assets/featured/blog.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-blog.svg" width="100%" /><img src="assets/profile/gallery-blog.svg" width="49.5%" alt="Blogging platform — Article grid and category filters" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/blog-editor.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-blog-editor.svg" width="100%" /><img src="assets/profile/gallery-blog-editor.svg" width="49.5%" alt="Blogging platform — Post editor with a cover image upload" /></picture></a>
+  <a href="assets/featured/blog.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-blog.svg" width="100%" /><img src="assets/profile/gallery-blog.svg" width="50%" alt="Blogging platform — Article grid and category filters" /></picture></a><a href="assets/featured/blog-editor.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-blog-editor.svg" width="100%" /><img src="assets/profile/gallery-blog-editor.svg" width="50%" alt="Blogging platform — Post editor with a cover image upload" /></picture></a>
 </p>
 
 <p align="center">
@@ -83,7 +83,7 @@ An agency site where visitors can explore work, compare plans and book a call.
 <code>Next.js</code> <code>TypeScript</code> <code>Framer Motion</code>
 
 <p align="center">
-  <a href="assets/featured/kree8.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-kree8.svg" width="100%" /><img src="assets/profile/gallery-kree8.svg" width="49.5%" alt="Kree8 — Agency home page" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/kree8-pricing.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-kree8-pricing.svg" width="100%" /><img src="assets/profile/gallery-kree8-pricing.svg" width="49.5%" alt="Kree8 — Service options and pricing plans" /></picture></a>
+  <a href="assets/featured/kree8.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-kree8.svg" width="100%" /><img src="assets/profile/gallery-kree8.svg" width="50%" alt="Kree8 — Agency home page" /></picture></a><a href="assets/featured/kree8-pricing.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-kree8-pricing.svg" width="100%" /><img src="assets/profile/gallery-kree8-pricing.svg" width="50%" alt="Kree8 — Service options and pricing plans" /></picture></a>
 </p>
 
 <p align="center">
@@ -99,7 +99,7 @@ A real estate dashboard for managing property listings, WhatsApp conversations a
 <code>React</code> <code>FastAPI</code> <code>Supabase</code>
 
 <p align="center">
-  <a href="assets/featured/holatrato.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-holatrato.svg" width="100%" /><img src="assets/profile/gallery-holatrato.svg" width="49.5%" alt="HolaTrato — WhatsApp assistant for property sales" /></picture></a><picture><source media="(max-width: 700px)" srcset="assets/ui/gap.svg" width="0" height="0" /><img src="assets/ui/gap.svg" width="1%" alt="" /></picture><a href="assets/featured/holatrato-dashboard.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-holatrato-dashboard.svg" width="100%" /><img src="assets/profile/gallery-holatrato-dashboard.svg" width="49.5%" alt="HolaTrato — Property listings and recent conversations" /></picture></a>
+  <a href="assets/featured/holatrato.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-holatrato.svg" width="100%" /><img src="assets/profile/gallery-holatrato.svg" width="50%" alt="HolaTrato — WhatsApp assistant for property sales" /></picture></a><a href="assets/featured/holatrato-dashboard.webp"><picture><source media="(max-width: 700px)" srcset="assets/profile/gallery-holatrato-dashboard.svg" width="100%" /><img src="assets/profile/gallery-holatrato-dashboard.svg" width="50%" alt="HolaTrato — Property listings and recent conversations" /></picture></a>
 </p>
 
 <p align="center">
